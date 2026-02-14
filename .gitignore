@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Config (sensitive)
+.env
+.env.local
+*.local.json
+
+# Backups
+backups/
+*.backup
+
+# Generated reports
+CODEBASE_AUDIT.md
+quality-report.json
+test-report.json

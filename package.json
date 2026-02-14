@@ -1,0 +1,101 @@
+{
+  "name": "codebase-intelligence-system",
+  "version": "1.0.0",
+  "description": "A comprehensive suite of 7 Claude Code skills for automated codebase analysis, refactoring, documentation, PR generation, quality enforcement, and test validation. Transform your codebase from analysis to PR-ready in one intelligent workflow.",
+  "license": "MIT",
+  "author": "Codebase Intelligence System",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/codebase-intelligence-system"
+  },
+  "keywords": [
+    "claude-code",
+    "codebase-analysis",
+    "refactoring",
+    "documentation",
+    "pull-request",
+    "code-quality",
+    "testing",
+    "automation",
+    "orchestration"
+  ],
+  "skills": {
+    "codebase-analyzer": {
+      "name": "codebase-analyzer",
+      "description": "Comprehensive codebase intelligence analyzer",
+      "category": "analysis",
+      "version": "1.0.0"
+    },
+    "component-refactorer": {
+      "name": "component-refactorer",
+      "description": "Intelligent code refactoring tool",
+      "category": "refactoring",
+      "version": "1.0.0"
+    },
+    "documentation-updater": {
+      "name": "documentation-updater",
+      "description": "Intelligent documentation maintenance tool",
+      "category": "documentation",
+      "version": "1.0.0"
+    },
+    "pr-description-generator": {
+      "name": "pr-description-generator",
+      "description": "Intelligent pull request description generator",
+      "category": "pr-automation",
+      "version": "1.0.0"
+    },
+    "code-quality-enforcer": {
+      "name": "code-quality-enforcer",
+      "description": "Automated code quality enforcement tool",
+      "category": "quality",
+      "version": "1.0.0"
+    },
+    "test-validator": {
+      "name": "test-validator",
+      "description": "Comprehensive test validation tool",
+      "category": "testing",
+      "version": "1.0.0"
+    },
+    "master-orchestrator": {
+      "name": "master-orchestrator",
+      "description": "Ultimate automation skill orchestrator",
+      "category": "orchestration",
+      "version": "1.0.0"
+    }
+  },
+  "skillDependencies": {
+    "component-refactorer": ["codebase-analyzer"],
+    "documentation-updater": ["component-refactorer"],
+    "pr-description-generator": ["documentation-updater"],
+    "code-quality-enforcer": ["pr-description-generator"],
+    "test-validator": ["code-quality-enforcer"],
+    "master-orchestrator": [
+      "codebase-analyzer",
+      "component-refactorer",
+      "documentation-updater",
+      "pr-description-generator",
+      "code-quality-enforcer",
+      "test-validator"
+    ]
+  },
+  "supportedFrameworks": [
+    "React",
+    "Next.js",
+    "Astro",
+    "Flask",
+    "TypeScript",
+    "JavaScript",
+    "Python"
+  ],
+  "supportedTools": {
+    "testing": ["Jest", "Vitest", "Cypress", "Playwright", "Mocha"],
+    "linting": ["ESLint", "Stylelint", "Prettier"],
+    "typeChecking": ["TypeScript"],
+    "versionControl": ["Git", "GitHub"]
+  },
+  "minimumRequirements": {
+    "claudeCode": ">=1.0.0",
+    "git": "optional",
+    "nodePackages": "optional"
+  }
+}
